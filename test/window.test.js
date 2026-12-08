@@ -11,3 +11,7 @@ test('an empty series has zero matches', () => {
 test('reversed bounds are rejected', () => {
   assert.throws(() => countInWindow([2], 3, 1), RangeError);
 });
+
+test('a zero-width interval counts exact matches only', () => {
+  assert.equal(countInWindow([1, 2, 2, 3], 2, 2), 2);
+});
