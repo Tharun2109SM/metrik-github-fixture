@@ -1,0 +1,6 @@
+{
+  "name": "synthetic-window-counter",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test test/window.test.js" }
+}
